@@ -35,7 +35,7 @@ To connect to the server use `ClusterWS` instance:
 ClusterWS socket = new ClusterWS("ws://localhost:80");
 socket.connect();
 ```
-### Optional configurations
+## Optional configurations
 ```java
 /**
    autoReconnect: boolean - allow to auto-reconnect to the server on lost connection. (default false)
