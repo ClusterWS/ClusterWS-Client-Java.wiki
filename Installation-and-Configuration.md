@@ -32,7 +32,11 @@ dependencies {
 ## Configuration
 To connect to the server use `ClusterWS` instance: 
 ```java
-ClusterWS socket = new ClusterWS("ws://localhost:80");
+/**
+   url: string - url to the server with ws/wss and port at the end. (must be provided)
+*/
+String url = "ws://localhost:80";
+ClusterWS socket = new ClusterWS(url);
 socket.connect();
 ```
 ## Optional configurations
