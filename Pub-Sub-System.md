@@ -62,7 +62,7 @@ socket.setClusterWSListener(new IClusterWSListener() {
 ```
 in case if you want to get the channel from the socket (must be subscribed before) you can use `getChannelByName` method
 ```java
-Channel channel = socket.getChannelByName("channel-name")
-channel.publish("message-to-that-channel")
+Channel channel = socket.getChannelByName("channel-name");
+channel.publish("message-to-that-channel");
 ```
 ***Note: You can subscribe to the channels only if a socket is connected to the server (not before that). You can subscribe on `connect` event or on any other events you emit from the server.***
