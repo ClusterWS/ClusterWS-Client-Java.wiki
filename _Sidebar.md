@@ -1,4 +1,4 @@
-**1. [[Home]]**
+**1. [[Home]] | [[Главная страница]]**
 
 **2. [[Installation and Configuration]]**
 
