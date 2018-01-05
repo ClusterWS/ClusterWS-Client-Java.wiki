@@ -1,6 +1,6 @@
 ClusterWS Java Client provides an easy interface to communicate with ClusterWS server. 
 
-***Please note that `send` and `on` events are used only to have `server` <-> `client` communication, you won't be able to communicate across different CPU and Machines (only if you use `publish` event from the server). To communicate across CPU and Machines use Pub/Sub system.***
+***Please note that `send` and `on` events are used only for `server` <-> `client` communication, you won't be able to communicate with another user across different CPU and Machines. To communicate with another user across CPU and Machines use Pub/Sub system. (check `client` <-> `client` communication guide for more information)***
 
 ### Listen on events from server
 To listen on events which are send from server you should use `on` method:
@@ -37,8 +37,7 @@ socket.setClusterWSListener(new IClusterWSListener() {
 ### Send events to the server
 To send message to the server you should use `send` method:
 ```java
-// data can be anything you want
-socket.send("my-event-name", data);
+socket.send("my-event-name", "any-data-you-want");
 ```
 
 *Try to do not send events which starts with `#` or reserved `disconnect`, `connection`, `error` events.*
