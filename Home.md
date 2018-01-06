@@ -6,6 +6,10 @@
 
 The main purpose of this repository is to enable an easy way to connect front-end app with ClusterWS WebSocket server.
 
+Please follow all changes in [Releases](https://github.com/ClusterWS/ClusterWS-Client-Java/releases).
+
+### Guides
+
 1. [[Installation and Configuration]]
 2. [[Handle Socket]]
 3. [[Pub/Sub System]]
