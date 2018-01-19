@@ -1,5 +1,5 @@
 ## Installation
-There are two ways to install ClusterWS Client Swift library
+There are two ways to install ClusterWS Client Java library
 
 ### Maven
 ```xml
