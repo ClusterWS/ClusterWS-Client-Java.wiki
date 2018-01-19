@@ -1,26 +1,51 @@
 ## Installation
+There are two ways to install ClusterWS Client Swift library
 
-ClusterWS-Client-Swift is compatible with
-[CocoaPods](http://cocoapods.org/). With CocoaPods, just add this to
-your Podfile:
+### Maven
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
 
-```ruby
-pod 'ClusterWS-Client-Swift'
+<dependency>
+    <groupId>com.github.ClusterWS</groupId>
+    <artifactId>ClusterWS-Client-Java</artifactId>
+    <version>1.5.0</version>
+</dependency>
+```
+
+### Gradle
+```Gradle
+allprojects {
+    repositories {
+        maven { url 'https://jitpack.io' }
+    }
+}
+	
+dependencies {
+    compile 'com.github.ClusterWS:ClusterWS-Client-Java:1.5.0'
+}
 ```
 ## Configuration
 To connect to the server use `ClusterWS` instance: 
-```swift
-let webSocket = ClusterWS(url: "host", port: portNumber)
-webSocket.delegate = self
-webSocket.connect()
+```java
+/**
+   url: string - url to the server with ws/wss and port at the end. (must be provided)
+*/
+String url = "ws://localhost:80";
+ClusterWS socket = new ClusterWS(url);
+socket.connect();
 ```
 ## Optional configurations
-```swift
+```java
 /**
-    autoReconnect: '{boolean} allow to auto-reconnect to the server on lost connection (default false)',
-    reconnectionIntervalMin: '{number} how often it will try to reconnect in seconds (default 1.0)',
-    reconnectionIntervalMax: '{number} how often it will try to reconnect in seconds (default 5.0)',
-    reconnectionAttempts: '{number} how many attempts, 0 means without limit (default 0)'
+   autoReconnect: boolean - allow to auto-reconnect to the server on lost connection. (default false)
+   reconnectionIntervalMin: int - how long min time wait. (default 1000) in ms
+   reconnectionIntervalMax: int - how long max time wait. (default 5000) in ms
+   reconnectionAttempts: int - how many times to try, 0 means without limit. (default 0)
 */
-webSocket.setReconnection(autoReconnect: true, reconnectionIntervalMin: 1.0, reconnectionIntervalMax: 5.0, reconnectionAttempts: 0)
+socket.setReconnection(autoReconnect,reconnectionIntervalMin,reconnectionIntervalMax,reconnectionAttempts);
 ```
