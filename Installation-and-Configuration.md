@@ -13,7 +13,7 @@ There are two ways to install ClusterWS Client Java library
 <dependency>
     <groupId>com.github.ClusterWS</groupId>
     <artifactId>ClusterWS-Client-Java</artifactId>
-    <version>3.0.1</version>
+    <version>3.0.2</version>
 </dependency>
 ```
 
@@ -26,7 +26,7 @@ allprojects {
 }
 	
 dependencies {
-    compile 'com.github.ClusterWS:ClusterWS-Client-Java:3.0.1'
+    compile 'com.github.ClusterWS:ClusterWS-Client-Java:3.0.2'
 }
 ```
 ## Configuration
